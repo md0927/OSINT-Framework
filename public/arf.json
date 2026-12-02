@@ -9055,6 +9055,26 @@
           "type": "folder",
           "children": [
             {
+              "name": "Fingerprint",
+              "type": "url",
+              "url": "https://fingerprint.to/",
+              "description": "Web-based OSINT investigation platform that searches across social networks, gaming platforms, developer communities and forums using usernames, email addresses or phone numbers. Supports real-time results, recursive discovery, profile analysis, filtering and result exports.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Digital footprint analysis, fraud investigation, impersonation detection and cross-platform profile discovery",
+              "input": "Username, email address, phone number or name",
+              "output": "Matching profiles, profile metadata, possible linked accounts and investigation results",
+              "opsec": "active",
+              "opsecNote": "Queries supported platforms and third-party search providers through Fingerprint infrastructure. Search matches do not independently establish identity. Search history can be disabled.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": false,
+              "editUrl": false,
+              "api": false,
+              "invitationOnly": false,
+              "deprecated": false
+            },
+            {
               "name": "InfoFlow Public People Search In Chilean",
               "type": "url",
               "url": "https://infoflow.cloud/",
